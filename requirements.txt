@@ -1,0 +1,5 @@
+﻿pygame
+requests
+opencv-python
+numpy
+websockets
